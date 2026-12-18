@@ -24,8 +24,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   binary files.
 - OpenSSF Baseline badge in the README.
 - A `gitleaks` pre-commit hook scans staged changes for secrets.
-- A Gitleaks CI workflow scans pushes and pull requests for secrets, plus a weekly
-  full-history scan.
+- A Gitleaks CI workflow scans every commit a push or pull request adds for secrets,
+  including each merge commit's diff against every parent, plus a weekly full-history
+  scan. It runs the checksum-verified gitleaks CLI at the pre-commit hook's version.
 
 ### Changed
 
