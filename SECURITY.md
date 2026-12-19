@@ -52,7 +52,9 @@ Static analysis runs on every push and pull request:
   Security tab
 - **gitleaks** — secret scanning of every commit that a push to `master` or a
   pull request against `master` adds (including each merge commit's diff
-  against every parent), a weekly full-history scan, and a pre-commit hook
+  against every parent), a weekly full-history scan, and a pre-commit hook;
+  findings from pull request and full-history scans are published, redacted,
+  to the Security tab
 
 Sanitizer presets are available for local testing:
 
