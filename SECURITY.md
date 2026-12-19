@@ -50,9 +50,9 @@ Static analysis runs on every push and pull request:
 - **scan-build** — Clang Static Analyzer HTML reports
 - **CodeQL** (`security-extended`) — weekly scan; results published to the
   Security tab
-- **gitleaks** — secret scanning of every commit a push or pull request adds
-  (including each merge commit's diff against every parent), a weekly
-  full-history scan, and a pre-commit hook
+- **gitleaks** — secret scanning of every commit that a push to `master` or a
+  pull request against `master` adds (including each merge commit's diff
+  against every parent), a weekly full-history scan, and a pre-commit hook
 
 Sanitizer presets are available for local testing:
 
