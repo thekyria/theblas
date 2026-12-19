@@ -26,7 +26,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - A `gitleaks` pre-commit hook scans staged changes for secrets.
 - A Gitleaks CI workflow scans every commit a push or pull request adds for secrets,
   including each merge commit's diff against every parent, plus a weekly full-history
-  scan. It runs the checksum-verified gitleaks CLI at the pre-commit hook's version.
+  scan. It runs the checksum-verified gitleaks CLI at the pre-commit hook's version, and
+  pull request and full-history findings are uploaded, redacted, to the Security tab.
 
 ### Changed
 
